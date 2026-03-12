@@ -2007,3 +2007,8 @@ projects:
     pypi_id: pipeless-ai
     category: computer-vision
     description: An open-source framework to create and deploy computer vision applications in minutes.
+  - name: agent-friend
+    github_id: 0-co/agent-friend
+    pypi_id: agent-friend
+    category: utilities
+    description: "51-tool Python library for AI agents. Zero dependencies."
